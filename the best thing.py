@@ -28,8 +28,6 @@ if sign=='/':
  sc=num1/num2
 st.title("Welcome to Mohamed's game ")
 st.write(num1,sign,num2)
-name=st.string_input("ا
-من فضلك ادخل اسمك ")
 number=st.number_input("ادخل النتيجه ")
 if st.button("تأكيد التخمين "):
   st.session_state.count += 1
@@ -43,6 +41,7 @@ if st.button("السؤال التالي "):
     del st.session_state.num1
     del st.session_state.num2
     del st.session_state.sign
+    del number
     st.rerun()
 if st.session_state.num > 0 and st.session_state.num % 10 == 0:
   st.success("انت بطل! تحدي صديقك انه بالطبع لن يستطيع ان يصل لمستواك  ")
